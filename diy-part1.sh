@@ -13,3 +13,7 @@
 # 移除openwrt feeds过时的luci版本
 rm -rf feeds/luci/applications/luci-app-passwall
 git clone https://github.com/Openwrt-Passwall/openwrt-passwall package/passwall-luci
+
+# 删除 ImmortalWrt feeds 中自带的 luci-theme-argon（避免版本冲突）
+rm -rf feeds/luci/themes/luci-theme-argon
+git clone -b master https://github.com package/luci-theme-argon
